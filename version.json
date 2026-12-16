@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "critical": false,
+  "changelog": [
+    "Første udgave: pool ved GTA's poolborde",
+    "Hent en kø i køstativet, sigt, gå hen til bordet og træk køen tilbage for at støde",
+    "8-ball med regler, kuglen i hånden og valgfri indsats, samt træning",
+    "Serveren regner alle kugler ud, så alle omkring bordet ser det samme"
+  ],
+  "download": "https://komadev.dk"
+}
